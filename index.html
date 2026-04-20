@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animelight — Смотреть аниме онлайн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-lines"></div>
+
+    <header>
+        <div class="logo">Anime<span>light</span></div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Введите название (напр. Наруто)...">
+            <button onclick="searchAnime()">Найти</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="player-section">
+            <div class="video-container">
+                <!-- Реальный плеер будет загружаться сюда -->
+                <iframe id="animePlayer" src="https://kodik.info" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+                
+                <div class="player-controls">
+                    <button class="skip-btn" onclick="skipIntro()">Пропустить опенинг</button>
+                </div>
+            </div>
+
+            <div class="anime-info">
+                <h1 id="animeTitle">Магическая битва</h1>
+                <p style="color: var(--accent); margin-top: -10px;">Используйте кнопки внутри плеера для выбора серии и озвучки</p>
+            </div>
+        </section>
+
+        <section class="instructions">
+            <div class="card">
+                <h3>Как пользоваться:</h3>
+                <p>1. Введите название аниме в поиске.</p>
+                <p>2. Плеер Kodik сам подтянет все доступные <b>сезоны</b>, <b>серии</b> и <b>озвучки</b>.</p>
+                <p>3. Внутри плеера нажмите на иконку списка, чтобы сменить серию.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
